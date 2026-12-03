@@ -2,10 +2,10 @@
   "meilleur_modele": "Naive Bayes",
   "resultats": {
     "Naive Bayes": {
-      "accuracy": 0.9864,
+      "accuracy": 0.986434,
       "precision": 0.975,
-      "recall": 0.9141,
-      "f1": 0.9435,
+      "recall": 0.914062,
+      "f1": 0.943548,
       "matrice_confusion": [
         [
           901,
@@ -18,10 +18,10 @@
       ]
     },
     "Régression logistique": {
-      "accuracy": 0.9835,
-      "precision": 0.9237,
-      "recall": 0.9453,
-      "f1": 0.9344,
+      "accuracy": 0.983527,
+      "precision": 0.923664,
+      "recall": 0.945312,
+      "f1": 0.934363,
       "matrice_confusion": [
         [
           894,

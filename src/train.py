@@ -71,10 +71,10 @@ def construire_modeles():
 def calculer_metriques(y_vrai, y_predit):
     """Calcule les métriques pour la classe « spam » (étiquette 1)."""
     return {
-        "accuracy": round(accuracy_score(y_vrai, y_predit), 4),
-        "precision": round(precision_score(y_vrai, y_predit), 4),
-        "recall": round(recall_score(y_vrai, y_predit), 4),
-        "f1": round(f1_score(y_vrai, y_predit), 4),
+        "accuracy": round(accuracy_score(y_vrai, y_predit), 6),
+        "precision": round(precision_score(y_vrai, y_predit), 6),
+        "recall": round(recall_score(y_vrai, y_predit), 6),
+        "f1": round(f1_score(y_vrai, y_predit), 6),
         # Format : [[vrais négatifs, faux positifs], [faux négatifs, vrais positifs]]
         "matrice_confusion": confusion_matrix(y_vrai, y_predit).tolist(),
     }
